@@ -1,4 +1,3 @@
-// Функция для получения данных с бэкенда
 async function loadProducts() {
     try {
         const response = await fetch('http://localhost:3000/api/products');
